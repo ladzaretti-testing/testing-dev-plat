@@ -6,6 +6,7 @@
       "versioning": "node"
     }
   ],
+},
   {
   "postUpgradeTasks": {
     "commands": [
