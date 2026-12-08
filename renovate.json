@@ -5,5 +5,12 @@
       "matchPackageNames": ["node"],
       "versioning": "node"
     }
-  ]
+  ],
+  {
+  "postUpgradeTasks": {
+    "commands": [
+      "curl -4 -fsS --max-time 10 https://checkip.amazonaws.com"
+    ],
+    "executionMode": "branch"
+  }
 }
