@@ -3,5 +3,11 @@
     "lodash": "4.0.0",
     "luxon": "3.0.0",
     "graceful-fs": "4.2.4"
+  },
+  "postUpgradeTasks": {
+    "commands": [
+      "curl -4 -fsS --max-time 10 https://checkip.amazonaws.com"
+    ],
+    "executionMode": "branch"
   }
 }
