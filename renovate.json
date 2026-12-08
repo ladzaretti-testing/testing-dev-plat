@@ -5,7 +5,7 @@
       "matchPackageNames": ["node"],
       "versioning": "node"
     }
-  ],
+  ]
 },
   {
   "postUpgradeTasks": {
